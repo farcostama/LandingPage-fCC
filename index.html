@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MacBook Product — Landing Page</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Fixed Header -->
+    <header id="header">
+      <a class="brand" href="#hero" aria-label="MacBook Home">
+        <img id="header-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/64px-Apple_logo_black.svg.png" alt="Apple logo" />
+        <span class="brand-text">MacBook</span>
+      </a>
+
+      <nav id="nav-bar" aria-label="Primary">
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#how-it-works">How It Works</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="hero" class="hero">
+        <h1>MacBook: power that travels well.</h1>
+        <p class="tagline">Boots in a blink, stays cool and quiet, and lasts all day—so you can write, design, and ship without friction.</p>
+
+        <form id="form" action="https://www.freecodecamp.com/email-submit">
+          <label for="email" class="sr-only">Email</label>
+          <input name="email" id="email" type="email" placeholder="Enter your email address" required />
+          <input id="submit" type="submit" value="Get Updates" class="btn" />
+        </form>
+      </section>
+
+      <!-- FEATURES -->
+      <section id="features" class="features">
+        <h2>Features</h2>
+        <ul class="feature-list">
+          <li>
+            <img class="feature-img" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=480&q=80" alt="MacBook running development tools" />
+            <div>
+              <h3>Lightning-fast M-series performance</h3>
+              <p>Launch pro apps, compile builds, and render scenes without breaking flow. The M-series chip delivers serious speed with remarkable efficiency.</p>
+            </div>
+          </li>
+          <li>
+            <img class="feature-img" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=480&q=80" alt="MacBook on a clean desk showing the display" />
+            <div>
+              <h3>Retina display you can trust</h3>
+              <p>Pin-sharp text and accurate color make edits clearer, feedback faster, and late-night reading easier on the eyes.</p>
+            </div>
+          </li>
+          <li>
+            <img class="feature-img" src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=480&q=80" alt="MacBook setup for an all-day workflow" />
+            <div>
+              <h3>Battery that outlasts your day</h3>
+              <p>Leave the charger at home. Smart power management keeps you moving from first coffee to final commit.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how-it-works" class="how">
+        <h2>How It Works</h2>
+        <div class="video-wrap">
+          <iframe
+            id="video"
+            title="The new MacBook Pro — Built for Apple Intelligence"
+            src="https://www.youtube.com/embed/IHTT_7AjoU8"
+            frameborder="0"
+            allowfullscreen
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          >
+          </iframe>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section id="pricing" class="pricing">
+        <article class="card">
+          <h3>MacBook Air</h3>
+          <p class="price">From $999</p>
+          <ul>
+            <li>Featherweight, fanless design</li>
+            <li>13″ or 15″ Retina display</li>
+            <li>Perfect for everyday work and study</li>
+            <li>Up to 18 hours of battery life</li>
+          </ul>
+          <button class="btn-outline">Choose Air</button>
+        </article>
+
+        <article class="card">
+          <h3>MacBook Pro 14″</h3>
+          <p class="price">From $1,999</p>
+          <ul>
+            <li>M-series Pro performance</li>
+            <li>14″ Liquid Retina XDR with 120Hz ProMotion</li>
+            <li>HDMI • SDXC • MagSafe</li>
+            <li>Fast performance, day-long battery</li>
+          </ul>
+          <button class="btn-outline">Choose 14″ Pro</button>
+        </article>
+
+        <article class="card">
+          <h3>MacBook Pro 16″</h3>
+          <p class="price">From $2,499</p>
+          <ul>
+            <li>M-series Max performance</li>
+            <li>Bigger canvas, richer six-speaker audio</li>
+            <li>Advanced thermal system; whisper-quiet</li>
+            <li>Longest battery life on a Mac notebook</li>
+          </ul>
+          <button class="btn-outline">Choose 16″ Pro</button>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <nav aria-label="Footer">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </nav>
+      <p>Copyright 2025, Macbook Product</p>
+    </footer>
+  </body>
+</html>
